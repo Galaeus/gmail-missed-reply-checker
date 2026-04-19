@@ -1,0 +1,7 @@
+credentials.json
+token.json
+missed_replies.html
+gmail_checker.log
+__pycache__/
+*.pyc
+.env
